@@ -1,3 +1,17 @@
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/1c94f4c2-fe96-43a8-b93e-8ccb9480af95" width="40%" alt="Pizza Time Theatre - Now with AI!">
+</p>
+
+## Table of Contents
+- [Overview](#overview)
+- [A Brief History](#a-brief-history)
+- [Hardware Overview](#hardware-overview)
+- [Software Used](#software-used)
+- [Installation and Setup](#installation-and-setup)
+- [Software Functionality Overview](#software-functionality-overview)
+- [Custom Shows](#custom-shows)
+- [Future Goals](#future-goals)
+
 # Overview
 The purpose of this project (if it can be said to have any legitimate purpose) is to retrofit a 1981 Cyberamic animatronic from Pizza Time Theatre, better known as part of Chuck E. Cheese’s band. The featured character for this project is Pasqually, the Italian chef renowned for making pizza, singing opera, playing the concertina, and embodying some questionable cultural stereotypes
 
@@ -10,12 +24,16 @@ Programming was done in Python, and implements the following features:
 * Gamepad support for additional movement control
 * Voice support to execute predefined commands in offline mode
 * Speech-to-text in online mode
-* [ChatGPT](https://chatgpt.com/)or [DeepSeek](https://www.deepseek.com/) integration in online mode
+* [ChatGPT](https://chatgpt.com/) or [DeepSeek](https://www.deepseek.com/) integration in online mode
 * Text-to-speech using a cloned voice from original recordings
 * MIDI support for recording and editing animations for shows
 
 # A Brief History
 One day while browsing eBay, I came across a posting for a 40 year old Pasqually animatronic. He had definitely seen better days, and all of his cosmetics were beyond repair. His metal frame and most of his air cylinders, however, were still in decent shape after decades of abuse. Having a somewhat unhealthy obsession with animatronics and a bit of disposable income, my interest peaked. The seller had stated that Pasqually was only available for local pickup. Luckily, the mech was in a warehouse in a small Texas town, which happened to be a mere two hour drive from where my father lived. I called my dad and said, “I don’t know how I’m going to get this thing from you, but would you please go pick it up for me?”
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/2cfb665c-f4d3-4343-b169-3504b5521187" width="40%" alt="Pasqually didn't look so great...">
+</p>
 
 After some challenging packing and shipping issues, Pasqually arrived on my doorstep. Obviously all of his cosmetics had to be recreated, but I was faced with a decision: Faithfully restore him to working order as he was in 1981, or do a complete retrofit to bring him up to modern day standards. The historian in me leaned towards preservation, but the engineer in me couldn’t resist making improvements. The decision was made easier by the fact that I didn’t have the original reel-to-reel computer system used back in the early 1980’s to play the original show tapes with the animation data. Clearly, Pasqually deserved a makeover.
 
