@@ -79,6 +79,11 @@ That brings us to where we are today. I don’t imagine many people have access 
 * [Pico text-to-speech](https://picovoice.ai/blog/text-to-speech-apis-and-sdks/) for offline voice (optional)
 * A MIDI sequencer on a client machine to record and edit shows (optional)
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/99b32086-ff7e-4471-a638-88cb91bd9c7d" alt="HTML Interface">
+<br>The HTML interface for controlling Pasqually from any web browser.
+</p>
+
 # Installation and Setup
 To install all dependencies, simply run:
 
