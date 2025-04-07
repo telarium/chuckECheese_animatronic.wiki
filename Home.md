@@ -5,11 +5,13 @@
 ## Table of Contents
 - [Overview](#overview)
 - [A Brief History](#a-brief-history)
+- [System Overview](#system-overview)
 - [Hardware Overview](#hardware-overview)
 - [Software Used](#software-used)
 - [Installation and Setup](#installation-and-setup)
 - [Software Functionality Overview](#software-functionality-overview)
 - [Custom Shows](#custom-shows)
+- [Wifi Management](#wifi-management)
 - [Future Goals](#future-goals)
 
 # Overview
@@ -42,6 +44,11 @@ I went to work replacing all of the solenoids and swapping out any air cylinders
 Gradually the scope of the project began to spiral out of control. Before too long, I was creating a custom circuit board for a Raspberry Pi, adding wireless control, a web server, gamepad support, and more. Then the tech\ industry’s AI bubble began to emerge, and I realized it would be possible to have voice recognition, AI, and have him respond in a cloned voice from original recordings.
 
 That brings us to where we are today. I don’t imagine many people have access to these 40+ year old animatronics anymore, but people are beginning to 3D print their own recreations of the original Cyberamic frame. So if you’re working on your own Pizza Time Theatre project, or if you’re curious about how this was done and want proof that I didn’t fake the whole thing, I hope you’ll find this repository informative.
+
+# System Overview
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/855d792a-4c05-4ef0-b412-db0de3dfba35" alt="Mmm, block diagram...">
+</p>
 
 # Hardware Overview
 * Air compressor, 1–2 CFM at 90 PSI with at least an 8 gallon air tank
@@ -136,7 +143,8 @@ Example Workflow:
     * Place both files in the "shows" directory.
 
 Once added to the "shows" directory, the new show will automatically appear in the web frontend and can be played.
-Wifi Management
+
+# Wifi Management
 
 The user has the ability to use the web frontend to select different wifi networks and have Pasqually connect to them.
 
